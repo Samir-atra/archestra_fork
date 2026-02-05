@@ -38,7 +38,7 @@ fuser -k 9000/tcp 3000/tcp 9050/tcp || true
 
 
 # --- Configuration ---
-DELAY_SECONDS=30
+DELAY_SECONDS=10
 LOG_BOLD="\033[1m"
 LOG_BLUE="\033[1;34m"
 LOG_GREEN="\033[1;32m"
